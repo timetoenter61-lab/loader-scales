@@ -259,11 +259,17 @@ footer {
 .showcase-layout {
     min-height: calc(100vh - 88px);
     display: grid;
-    grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.2fr);
+    grid-template-columns: 1fr minmax(300px, 0.5fr);
     align-items: center;
-    gap: 48px;
+    gap: 0;
     padding-top: 56px;
     padding-bottom: 56px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.showcase-copy {
+    padding-right: 20px;
 }
 
 .showcase-copy h1 {
